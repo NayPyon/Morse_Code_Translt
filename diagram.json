@@ -7,8 +7,8 @@
     {
       "type": "wokwi-lcd1602",
       "id": "lcd1",
-      "top": -235,
-      "left": -15,
+      "top": -272,
+      "left": -13.6,
       "attrs": { "pins": "i2c", "address": "0x27" }
     },
     {
@@ -80,26 +80,21 @@
     [ "lcd1:VCC", "uno:5V", "red", [ "h-55", "v440", "h195" ] ],
     [ "lcd1:SDA", "uno:A4", "blue", [ "h-45", "v440", "h260" ] ],
     [ "lcd1:SCL", "uno:A5", "orange", [ "h-35", "v440", "h260" ] ],
-
     [ "ledDot:A", "uno:8", "gold", [ "v15", "h-155" ] ],
     [ "ledDot:C", "rDot:1", "black", [ "v10" ] ],
     [ "rDot:2", "uno:GND.1", "black", [ "v65", "h-230" ] ],
-
     [ "ledDash:A", "uno:7", "blue", [ "v25", "h-225" ] ],
     [ "ledDash:C", "rDash:1", "black", [ "v10" ] ],
     [ "rDash:2", "uno:GND.1", "black", [ "v65", "h-310" ] ],
-
     [ "ledReady:A", "uno:6", "green", [ "v35", "h-295" ] ],
     [ "ledReady:C", "rReady:1", "black", [ "v10" ] ],
     [ "rReady:2", "uno:GND.1", "black", [ "v65", "h-390" ] ],
-
     [ "bz1:2", "uno:9", "cyan", [ "v25", "h-110", "v-215", "h-115" ] ],
     [ "bz1:1", "uno:GND.3", "black", [ "v45", "h-225" ] ],
-
     [ "btnMorse:1.l", "uno:2", "green", [ "h-25", "v-325", "h185" ] ],
     [ "btnMorse:2.l", "uno:GND.2", "black", [ "h-10", "v-50", "h90" ] ],
-
     [ "btnClear:1.l", "uno:3", "purple", [ "h-15", "v-35", "h170", "v-295", "h-145" ] ],
     [ "btnClear:2.l", "uno:GND.2", "black", [ "h-10", "v-35", "h-45" ] ]
-  ]
+  ],
+  "dependencies": {}
 }
